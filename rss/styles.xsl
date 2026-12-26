@@ -9,15 +9,15 @@
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title><xsl:value-of select="title" /> · RSS feed</title>
         <style>
-          :root { color-scheme: light dark; --bg:#F3F3F0; --panel:#fff; --text:#000; --soft:#2B2B2B; --muted:#5E615C; --line:#D9DAD5; --brand:#006B40; }
-          @media (prefers-color-scheme: dark) { :root { --bg:#000; --panel:#121212; --text:#fff; --soft:#DADBD6; --muted:#9EA19A; --line:#2A2A2A; --brand:#3CCB86; } }
+          :root { color-scheme: light dark; --bg:#FFFDF9; --panel:#fff; --tint:#FFF2CC; --text:#0B0B0B; --soft:#2E2E2B; --muted:#5C5C57; --line:#E6E3DA; --brand:#00663D; }
+          @media (prefers-color-scheme: dark) { :root { --bg:#000; --panel:#121212; --tint:#2A2106; --text:#fff; --soft:#DADBD6; --muted:#9EA19A; --line:#2A2A2A; --brand:#3CCB86; } }
           body { margin:0; background:var(--bg); color:var(--soft); font:17px/1.6 system-ui, sans-serif; }
           main { max-width:46rem; margin:0 auto; padding:48px 16px; }
           h1 { color:var(--text); font-size:2.4rem; line-height:1; margin:0 0 12px; }
-          .note { background:var(--panel); border:1px solid var(--line); border-left:6px solid var(--brand); border-radius:8px; padding:16px 20px; margin:24px 0 32px; }
+          .note { background:var(--tint); border-radius:14px; padding:18px 22px; margin:24px 0 32px; }
           .note p { margin:0 0 8px; } code { background:var(--bg); padding:2px 6px; border-radius:4px; word-break:break-all; }
           ol { list-style:none; padding:0; margin:0; display:grid; gap:16px; }
-          li { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:18px 20px; }
+          li { background:var(--panel); border:1px solid var(--line); border-radius:14px; padding:18px 22px; }
           li a { color:var(--text); font-weight:800; font-size:1.15rem; text-decoration:none; } li a:hover { text-decoration:underline; }
           .d { color:var(--muted); font-size:.85rem; margin:0 0 4px; } li p { margin:6px 0 0; }
           .back { display:inline-block; margin-top:32px; color:var(--brand); font-weight:700; }
